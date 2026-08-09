@@ -16,18 +16,26 @@ import SnackbarProvider from 'src/components/snackbar/snackbar-provider';
 import { SettingsProvider, SettingsDrawer } from 'src/components/settings';
 // auth
 import { AuthProvider, AuthConsumer } from 'src/auth/context/jwt';
+// pwa
+import RegisterServiceWorker from './register-sw';
 
 // ----------------------------------------------------------------------
 
 export const metadata = {
-  title: 'Minimal UI Kit',
-
+  title: 'Medico - Medical Education Platform',
+  applicationName: 'Medico',
   description:
-    'The starting point for your next project with Minimal UI Kit, built on the newest version of Material-UI ©, ready to be customized to your style',
-
-  keywords: 'react,material,kit,application,dashboard,admin,template',
+    'Medico - Advanced medical education and simulation platform for healthcare professionals',
+  keywords: 'medical,education,healthcare,simulation,training,medicine',
   manifest: '/manifest.json',
-
+  appleWebApp: {
+    capable: true,
+    statusBarStyle: 'default',
+    title: 'Medico',
+  },
+  formatDetection: {
+    telephone: false,
+  },
   icons: [
     {
       rel: 'icon',
@@ -78,6 +86,7 @@ export default function RootLayout({ children }: Props) {
                   <SettingsDrawer />
                   <ProgressBar />
                   <AuthConsumer>{children}</AuthConsumer>
+                  <RegisterServiceWorker />
                 </SnackbarProvider>
               </MotionLazy>
             </ThemeProvider>

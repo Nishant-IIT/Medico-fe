@@ -1,20 +1,24 @@
 {
-  "name": "Minimal UI",
-  "short_name": "Minimal UI",
+  "name": "Medico",
+  "short_name": "Medico",
+  "description": "Medico - Medical Education Platform",
   "display": "standalone",
   "start_url": "/",
   "theme_color": "#000000",
   "background_color": "#ffffff",
+  "orientation": "portrait-primary",
   "icons": [
     {
       "src": "favicon/android-chrome-192x192.png",
       "sizes": "192x192",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any maskable"
     },
     {
       "src": "favicon/android-chrome-512x512.png",
       "sizes": "512x512",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any maskable"
     }
   ]
 }
